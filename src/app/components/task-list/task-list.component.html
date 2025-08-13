@@ -1,0 +1,8 @@
+<div *ngFor="let day of days">
+  <h3>{{ day }}</h3>
+  <div *ngFor="let task of getTasksForDay(day)">
+    <p [class.completed]="task.completed">{{ task.title }}
+      <button (click)="markComplete(task)">✔</button>
+    </p>
+  </div>
+</div>

@@ -1,0 +1,8 @@
+<form (ngSubmit)="addTask()">
+  <input [(ngModel)]="title" name="title" placeholder="Task Title" required />
+  <input [(ngModel)]="description" name="description" placeholder="Description" />
+  <select [(ngModel)]="day" name="day">
+    <option *ngFor="let d of ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']" [value]="d">{{ d }}</option>
+  </select>
+  <button type="submit">Add Task</button>
+</form>

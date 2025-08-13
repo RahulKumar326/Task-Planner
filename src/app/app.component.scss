@@ -1,0 +1,54 @@
+
+@import './Styles/variables';
+
+.app-header {
+  background-color: $primary-color;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.day-card {
+  background: white;
+  border: 2px solid $primary-color;
+  border-radius: 8px;
+  width: 250px;
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.day-card h3 {
+  margin-top: 0;
+  color: $primary-color;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+button {
+  margin-left: 10px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+/* You can add global styles to this file, and also import other style files */
+body {
+  background-image: url('/assets/background.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
